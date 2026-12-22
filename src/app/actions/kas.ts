@@ -3,7 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { getSession } from "@/lib/auth";
 import { readKasDb, type TransactionType, writeKasDb } from "@/lib/kas";
-import type { ActionResult } from "@/app/actions/residents";
+import type { ActionResult } from "@/lib/action-result";
 
 function isManagerRole(role: string): boolean {
   return role === "ketua_rt" || role === "bendahara" || role === "sekretaris";

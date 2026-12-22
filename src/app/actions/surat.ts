@@ -5,7 +5,7 @@ import { revalidatePath } from "next/cache";
 import { getSession } from "@/lib/auth";
 import { generateNomorSurat, updateSuratDb } from "@/lib/surat";
 import { SURAT_JENIS } from "@/lib/surat-jenis";
-import type { ActionResult } from "@/app/actions/residents";
+import type { ActionResult } from "@/lib/action-result";
 
 function today() {
   return new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Jakarta" }).format(new Date());

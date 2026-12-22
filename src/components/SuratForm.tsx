@@ -2,7 +2,7 @@
 
 import { useActionState, useState } from "react";
 import { createSuratAction } from "@/app/actions/surat";
-import type { ActionResult } from "@/app/actions/residents";
+import type { ActionResult } from "@/lib/action-result";
 import { SURAT_JENIS } from "@/lib/surat-jenis";
 
 const field = "mt-1 block w-full rounded-lg border border-slate-400 bg-white px-3 py-2 text-sm text-slate-900 [color-scheme:light]";
