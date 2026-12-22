@@ -1,0 +1,153 @@
+{
+  "defaultMonthlyFee": 50000,
+  "transactions": [
+    {
+      "id": "trx-1797957080114",
+      "tanggal": "2026-12-22",
+      "tipe": "keluar",
+      "kategori": "lainnya",
+      "keterangan": "beli kertas untuk surat pengantar 3 rim",
+      "nominal": 100000,
+      "dicatatOleh": "Budi Santoso"
+    },
+    {
+      "id": "trx-1797957033756",
+      "tanggal": "2026-12-22",
+      "tipe": "masuk",
+      "kategori": "Iuran Bulanan",
+      "keterangan": "Iuran lingkungan 2026-12 - Blok B No. 11 (Fajar Nugroho)",
+      "nominal": 50000,
+      "unit": "Blok B No. 11",
+      "dicatatOleh": "Budi Santoso"
+    },
+    {
+      "id": "trx-1797957023788",
+      "tanggal": "2026-12-22",
+      "tipe": "masuk",
+      "kategori": "Iuran Bulanan",
+      "keterangan": "Iuran lingkungan 2026-12 - Blok B No. 11 (Fajar Nugroho)",
+      "nominal": 50000,
+      "unit": "Blok B No. 11",
+      "dicatatOleh": "Budi Santoso"
+    },
+    {
+      "id": "trx-01",
+      "tanggal": "2026-12-18",
+      "tipe": "keluar",
+      "kategori": "Kebersihan & Taman",
+      "keterangan": "Pembelian sapu lidi, kantong sampah & cairan disinfektan",
+      "nominal": 185000,
+      "dicatatOleh": "Siti Rahmawati"
+    },
+    {
+      "id": "trx-02",
+      "tanggal": "2026-12-15",
+      "tipe": "masuk",
+      "kategori": "Iuran Bulanan",
+      "keterangan": "Iuran lingkungan Des 2026 - Blok C No. 12",
+      "nominal": 50000,
+      "unit": "Blok C No. 12",
+      "dicatatOleh": "Siti Rahmawati"
+    },
+    {
+      "id": "trx-03",
+      "tanggal": "2026-12-12",
+      "tipe": "keluar",
+      "kategori": "Listrik & PJU",
+      "keterangan": "Token listrik lampu penerangan jalan gang Blok A-C",
+      "nominal": 200000,
+      "dicatatOleh": "Siti Rahmawati"
+    },
+    {
+      "id": "trx-04",
+      "tanggal": "2026-12-08",
+      "tipe": "masuk",
+      "kategori": "Iuran Bulanan",
+      "keterangan": "Iuran lingkungan Des 2026 - Blok A No. 08",
+      "nominal": 50000,
+      "unit": "Blok A No. 08",
+      "dicatatOleh": "Siti Rahmawati"
+    },
+    {
+      "id": "trx-05",
+      "tanggal": "2026-12-05",
+      "tipe": "masuk",
+      "kategori": "Iuran Bulanan",
+      "keterangan": "Iuran lingkungan Des 2026 - Blok B No. 05",
+      "nominal": 50000,
+      "unit": "Blok B No. 05",
+      "dicatatOleh": "Siti Rahmawati"
+    },
+    {
+      "id": "trx-06",
+      "tanggal": "2026-12-02",
+      "tipe": "masuk",
+      "kategori": "Iuran Bulanan",
+      "keterangan": "Iuran lingkungan Des 2026 - Blok A No. 01",
+      "nominal": 50000,
+      "unit": "Blok A No. 01",
+      "dicatatOleh": "Siti Rahmawati"
+    },
+    {
+      "id": "trx-07",
+      "tanggal": "2026-11-28",
+      "tipe": "masuk",
+      "kategori": "Saldo Awal / Lainnya",
+      "keterangan": "Saldo kas RT periode November 2026",
+      "nominal": 4250000,
+      "dicatatOleh": "Siti Rahmawati"
+    }
+  ],
+  "dues": [
+    {
+      "id": "due-kk01-202612",
+      "householdId": "kk-01",
+      "unit": "Blok A No. 01",
+      "kepalaKeluarga": "Budi Santoso",
+      "bulan": "2026-12",
+      "nominal": 50000,
+      "lunas": true,
+      "tanggalBayar": "2026-12-02"
+    },
+    {
+      "id": "due-kk02-202612",
+      "householdId": "kk-02",
+      "unit": "Blok B No. 05",
+      "kepalaKeluarga": "Hendra Wijaya",
+      "bulan": "2026-12",
+      "nominal": 50000,
+      "lunas": true,
+      "tanggalBayar": "2026-12-05"
+    },
+    {
+      "id": "due-kk03-202612",
+      "householdId": "kk-03",
+      "unit": "Blok C No. 12",
+      "kepalaKeluarga": "Andi Pratama",
+      "bulan": "2026-12",
+      "nominal": 50000,
+      "lunas": true,
+      "tanggalBayar": "2026-12-15"
+    },
+    {
+      "id": "due-kk04-202612",
+      "householdId": "kk-04",
+      "unit": "Blok A No. 08",
+      "kepalaKeluarga": "Slamet Riyadi",
+      "bulan": "2026-12",
+      "nominal": 50000,
+      "lunas": true,
+      "tanggalBayar": "2026-12-08"
+    },
+    {
+      "id": "due-kk05-202612",
+      "householdId": "kk-05",
+      "unit": "Blok B No. 11",
+      "kepalaKeluarga": "Fajar Nugroho",
+      "bulan": "2026-12",
+      "nominal": 50000,
+      "lunas": true,
+      "tanggalBayar": "2026-12-22"
+    }
+  ]
+}

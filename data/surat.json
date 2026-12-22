@@ -1,0 +1,60 @@
+{
+  "lastNumber": 3,
+  "requests": [
+    {
+      "id": "af19aa6d-13a8-486a-b2e5-8cfee22643da",
+      "jenis": "Pengantar KTP",
+      "keperluan": "mohon dibantu",
+      "pemohonId": "usr-warga-01",
+      "pemohonNama": "Andi Pratama",
+      "pemohonUnit": "Blok C No. 12",
+      "pemohonEmail": "warga@rt04.id",
+      "tanggalAjuan": "2026-12-23",
+      "status": "Selesai",
+      "nomorSurat": "003/RT04-RW02/XII/2026",
+      "diprosesOleh": "Budi Santoso",
+      "tanggalProses": "2026-12-23"
+    },
+    {
+      "id": "srt-01",
+      "nomorSurat": "001/RT04-RW02/XII/2026",
+      "jenis": "Surat Keterangan Domisili",
+      "keperluan": "Persyaratan administrasi perbankan / pembukaan rekening",
+      "pemohonId": "usr-warga-01",
+      "pemohonNama": "Andi Pratama",
+      "pemohonUnit": "Blok C No. 12",
+      "pemohonEmail": "warga@rt04.id",
+      "tanggalAjuan": "2026-12-10",
+      "status": "Selesai",
+      "catatanPengurus": "Silakan ambil surat bertanda tangan di rumah Ketua RT.",
+      "diprosesOleh": "Budi Santoso",
+      "tanggalProses": "2026-12-11"
+    },
+    {
+      "id": "srt-02",
+      "jenis": "Pengantar KTP",
+      "keperluan": "Pembaruan e-KTP karena perubahan alamat domisili",
+      "pemohonId": "usr-warga-01",
+      "pemohonNama": "Andi Pratama",
+      "pemohonUnit": "Blok C No. 12",
+      "pemohonEmail": "warga@rt04.id",
+      "tanggalAjuan": "2026-12-20",
+      "status": "Menunggu"
+    },
+    {
+      "id": "srt-03",
+      "nomorSurat": "002/RT04-RW02/XII/2026",
+      "jenis": "Surat Keterangan Usaha",
+      "keperluan": "Pengajuan izin usaha mikro (warung sembako) ke kelurahan",
+      "pemohonId": "usr-bendahara-01",
+      "pemohonNama": "Siti Rahmawati",
+      "pemohonUnit": "Blok B No. 05",
+      "pemohonEmail": "bendahara@rt04.id",
+      "tanggalAjuan": "2026-12-14",
+      "status": "Disetujui",
+      "catatanPengurus": "Disetujui. Sudah diverifikasi lokasi usaha.",
+      "diprosesOleh": "Budi Santoso",
+      "tanggalProses": "2026-12-15"
+    }
+  ]
+}
